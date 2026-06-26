@@ -7,7 +7,7 @@ import axios from "axios";
 import "./Form.css";
 import "./Photos.css";
 
-let API = "https://rizzchat-be-advq.onrender.com0";
+let API = "https://rizzchat-be-advq.onrender.com";
 
 function Photos(){
   let [files, setFiles] = useState([]);
